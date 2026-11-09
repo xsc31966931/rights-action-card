@@ -1,0 +1,10 @@
+# 机密：API KEY，严禁提交
+.env
+
+# 运行产物
+output/
+__pycache__/
+*.pyc
+
+# 探测实验数据（含调用明细，按需保留）
+coverage_report.json
