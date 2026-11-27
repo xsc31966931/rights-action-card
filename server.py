@@ -205,4 +205,4 @@ class Handler(BaseHTTPRequestHandler):
 if __name__ == "__main__":
     API_KEY = load_api_key()
     print(f"维权行动卡 Web 版已启动：http://127.0.0.1:{PORT}")
-    ThreadingHTTPServer(("127.0.0.1", PORT), Handler).serve_forever()
+    ThreadingHTTPServer(("0.0.0.0", PORT), Handler).serve_forever()
